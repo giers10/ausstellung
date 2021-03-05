@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapmap>
+<project version="0.5.0">
+  <paints>
+    <paint className="Video" locked="false" name="mangler.mp4" id="1">
+      <opacity>1</opacity>
+      <uri>/home/giers/Projects/WIP/master-ausstellung/mangler.mp4</uri>
+      <volume>1</volume>
+      <rate>1</rate>
+      <x>210.5</x>
+      <y>-35.5</y>
+    </paint>
+    <paint className="Color" locked="false" name="#00ff00" id="2">
+      <opacity>1</opacity>
+      <color>#7a6c59</color>
+    </paint>
+  </paints>
+  <mappings>
+    <mapping visible="true" className="ColorMapping" locked="false" depth="0" paintId="2" solo="false" name="" id="5">
+      <opacity>1</opacity>
+      <destination className="Mesh">
+        <locked>false</locked>
+        <nColumns>2</nColumns>
+        <nRows>2</nRows>
+        <vertices>
+          <vertex x="-364" y="-264"/>
+          <vertex x="-21" y="-245.8"/>
+          <vertex x="-336" y="-147.8"/>
+          <vertex x="-19.6" y="-138"/>
+        </vertices>
+      </destination>
+    </mapping>
+    <mapping visible="true" className="TextureMapping" locked="false" depth="1" paintId="1" solo="false" name="Mesh 1" id="1">
+      <opacity>1</opacity>
+      <destination className="Mesh">
+        <locked>false</locked>
+        <nColumns>2</nColumns>
+        <nRows>2</nRows>
+        <vertices>
+          <vertex x="-277.2" y="-252"/>
+          <vertex x="-175" y="-246.4"/>
+          <vertex x="-263.2" y="-165.2"/>
+          <vertex x="-169.4" y="-161"/>
+        </vertices>
+      </destination>
+      <source className="Mesh">
+        <locked>false</locked>
+        <nColumns>2</nColumns>
+        <nRows>2</nRows>
+        <vertices>
+          <vertex x="210.5" y="-35.5"/>
+          <vertex x="850.5" y="-35.5"/>
+          <vertex x="210.5" y="324.5"/>
+          <vertex x="850.5" y="324.5"/>
+        </vertices>
+      </source>
+    </mapping>
+    <mapping visible="true" className="ColorMapping" locked="false" depth="8" paintId="2" solo="false" name="" id="8">
+      <opacity>1</opacity>
+      <destination className="Ellipse">
+        <locked>false</locked>
+        <vertices>
+          <vertex x="-492.6" y="31.6"/>
+          <vertex x="-470.324" y="-60.0179"/>
+          <vertex x="-396" y="-2"/>
+          <vertex x="-418.276" y="89.6178"/>
+        </vertices>
+      </destination>
+    </mapping>
+  </mappings>
+</project>

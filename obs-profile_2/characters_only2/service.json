@@ -1,0 +1,8 @@
+{
+    "settings": {
+        "key": " live_70621426_bRfhilsNdaxdMFjcAwByTa3lrDtIVJ ",
+        "server": "rtmp://live-fra.twitch.tv/app",
+        "service": "Twitch"
+    },
+    "type": "rtmp_common"
+}
